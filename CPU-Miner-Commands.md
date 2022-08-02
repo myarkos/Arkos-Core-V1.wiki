@@ -7,3 +7,7 @@ Get your wallet address with the getaccountaddress "" command from the wallet's 
 For example my code would like this with my wallet.
 
 minerd -o stratum+tcp://137.184.37.95:3032 -u AX1mbHpFsVhH8Qkosa1qmik4iQacZMt5FL -p anything
+
+To add more CPU just add --threads=(the number of cpu)
+
+minerd -o stratum+tcp://137.184.37.95:3032 -u AX1mbHpFsVhH8Qkosa1qmik4iQacZMt5FL -p anything --threads=5
